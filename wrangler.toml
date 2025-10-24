@@ -1,0 +1,12 @@
+name = "cf-minesweeper"
+main = "src/optimized.js"
+compatibility_date = "2025-06-20"
+
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cf-minesweeper"
+database_id = "3b509677-d47d-46a1-9684-43df8ffcadc9"
+
+[env.production]
+name = "cf-minesweeper"
